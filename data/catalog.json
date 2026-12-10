@@ -1,0 +1,423 @@
+{
+  "currency": "PKR",
+  "locale": "en-PK",
+  "categories": [
+    {
+      "id": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal",
+      "slug": "deal",
+      "sortOrder": 1,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783208111/2f9958ca-82b6-4cfc-b225-271de2580e46.webp"
+    },
+    {
+      "id": "879dce89-9b66-4edb-b710-720bf16f5356",
+      "name": "Zinger Burger",
+      "slug": "zinger-burger",
+      "sortOrder": 2,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783212650/407604f5-efc1-4de2-8ad9-c66b8a9f83b9.png"
+    },
+    {
+      "id": "578dc9b4-eacb-4495-a13d-ec80f901355b",
+      "name": "Extra Special Flavours",
+      "slug": "extra-special-flavours",
+      "sortOrder": 3,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783209463/0610c170-ec81-4efa-9612-5661047071d4.png"
+    },
+    {
+      "id": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Special Flavour",
+      "slug": "special-flavour",
+      "sortOrder": 5,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783208752/ae12c02c-4860-4c07-8392-83f9143f850e.png"
+    },
+    {
+      "id": "8ab60bdf-30d8-4246-a3bc-e1280b400378",
+      "name": "Roll",
+      "slug": "roll",
+      "sortOrder": 6,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg"
+    },
+    {
+      "id": "d726810d-1c74-49b9-be8e-de2d07612811",
+      "name": "Calzone",
+      "slug": "calzone",
+      "sortOrder": 7,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783212418/1739cc28-496c-4804-ac27-b45c02cdc7ba.png"
+    },
+    {
+      "id": "d5e7c7a8-7116-4dc6-b8cb-dc3a6f56e8d0",
+      "name": "Pasta",
+      "slug": "pasta",
+      "sortOrder": 8,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783212993/ce379f8c-1065-4357-8f8a-75a1ec7112be.png"
+    },
+    {
+      "id": "99533a18-8bf9-4c97-a17d-dea26b33f39c",
+      "name": "Lasagna",
+      "slug": "lasagna",
+      "sortOrder": 9,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783212595/c235add4-df79-440d-826f-cf9185612706.png"
+    },
+    {
+      "id": "a00bf35a-3766-4f4e-a0db-cf5a75ed2fc3",
+      "name": "Fries",
+      "slug": "fries",
+      "sortOrder": 10,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783212778/6b6fc6ce-35ea-47de-b4ff-dbb4844c6b47.png"
+    },
+    {
+      "id": "fcaa5875-0430-4876-85be-aec298d46503",
+      "name": "Drinks",
+      "slug": "drinks",
+      "sortOrder": 11,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783213370/9bc096c5-92e2-4833-b136-dc1177e30b66.png"
+    }
+  ],
+  "items": [
+    {
+      "id": "e42c9dcb-2df4-48b5-84dc-28233bb07cc1",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 1",
+      "description": "1 Large Pizza, 3 Small Pizza",
+      "price": 1250,
+      "compareAtPrice": 1450,
+      "badge": {
+        "text": "Deal",
+        "color": "default"
+      },
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783215302/Red_and_Yellow_Burger_fast_Food_Instagram_Post_eayang.png",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "252ad279-d1bc-4551-aa6c-e92fc4da731a",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 2",
+      "description": "1 Large Pizza, 2 Small Pizza, 1Ltr Drink",
+      "price": 1250,
+      "compareAtPrice": 1450,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783216332/family_deal_q8gbkj.png",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "63a26223-51d0-4810-843f-5f763def8e5b",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 3",
+      "description": "3 Medium Pizza, 1.5Ltr Drink",
+      "price": 1450,
+      "compareAtPrice": 1600,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218481/deal3_ejm8ef.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "478cb6ce-6f4e-4834-9fe4-523d28d66254",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 4",
+      "description": "1 Large Pizza, 2 Medium Pizza, 1.5Ltr  Drink",
+      "price": 1700,
+      "compareAtPrice": 1900,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218481/deal4_edkqo9.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "6072aa0a-b4b8-4ab9-b5c1-dd8ad40ce8a6",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 5",
+      "description": "4 Medium Pizza with 1.5Ltr Drink",
+      "price": 1750,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218482/deal5_iv21kh.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "1b93eccc-ad1e-48cd-9263-1936dd269027",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 6",
+      "description": "10 Small Pizza with 1.5ltr Drink",
+      "price": 1850,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218481/deal2_ktihem.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "2de19b6c-8d0f-448c-8652-cd8542df688d",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 7",
+      "description": "3 Large Pizza with 1.5Ltr Drink",
+      "price": 2150,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218481/deal3_ejm8ef.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "462ef372-5f03-4ae4-b3b6-0054196b441e",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 8",
+      "description": "2 Large Pizza, 2 Medium Pizza with 1.5Ltr Drink",
+      "price": 2250,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783218482/deal7_vfvrsm.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "c156f62a-6c19-440b-ba92-8165b09f79a4",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 9",
+      "description": "4 Large Pizza with 1.5Ltr Drink",
+      "price": 2750,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227330/deal8_mhshwc.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "bd260c06-1ee2-411a-9f6f-076e01148f3d",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 10",
+      "description": "6 large Pizza with 1.5Ltr Drink",
+      "price": 3750,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/deal9_ojorq0.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "bf4bf319-b79c-43b5-95e8-f1cd626da688",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 11",
+      "description": "1 Large Pizza and 3 Rolls with 1Ltr Drink",
+      "price": 1350,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/1large-pizza-with-3-pizza-roll_xper25.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "50161761-eb8f-4965-b299-86b308c38031",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 12",
+      "description": "1 Large Pizza 1 Zinger with Fries and  1Ltr Drink",
+      "price": 1250,
+      "compareAtPrice": null,
+      "badge": {
+        "text": "Best Seller",
+        "color": "default"
+      },
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/one-large-pizza-one-zinger-with-fries_zufzxx.png",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "7d4664fa-db98-4a9c-8df3-f951040cf510",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 13",
+      "description": "1 Zinger with Fries, 2 Small Pizza with 1Ltr Drink",
+      "price": 1250,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227330/2-small-pizza-1-znger-burger-with-fries_tlqmmu.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "20c00bef-764e-45fc-9c54-da34065dc04d",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 14",
+      "description": "1 Large Pizza, 2 Zinger with Fries and 1Ltr Drink",
+      "price": 1550,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/1-large-pizza-2-zinger-burger-with-fries_c9krow.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "3239bbe7-6c7e-4ab8-bc17-f7feeacfe465",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 15",
+      "description": "2 Zinger with Fries and 1Ltr Drink",
+      "price": 1250,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227330/2-zinger-burger-with-fries-1-litter-coldrink_igkr3z.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "d00a8b75-dce8-48a2-b381-bebcfc0a5793",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 16",
+      "description": "5 Zinger with Fries 1.5Ltr Drink",
+      "price": 1800,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227330/5-zinger-with-fries-1.5-litter-coldrink_nhvu1n.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "d584ec38-a974-45a1-9f93-dd2abdbaef5a",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 17",
+      "description": "1 Large Pizza, 1 Zinger with Fries, 1 Pizza Fries and 1.5Ltr Drink",
+      "price": 1550,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/1-large-pizza-1pizza-fries-1zinger-burger-with-fries_dyig04.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "2d7ffc95-84cb-4857-8801-66233e1b4ca1",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 18",
+      "description": "2 Medium Pizza, 1 Zinger with Fries 1Ltr Drink",
+      "price": 1350,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227329/2-medium-pizza-1-zinger-burger_sdjk8l.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "5fd0fbad-f2a9-4733-8fa1-69ad38595077",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 19",
+      "description": "1 Large Pizza, 1 Zinger with Fries 1 Pizza Roll",
+      "price": 1250,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "d46b10c4-9f24-46bd-95a0-a70293b57128",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Deal 20",
+      "description": "1 Super Train Pizza, 4 Zinger with Fries, 1 Pizza Fries 1 Ltr and 1.5 Ltr Drink",
+      "price": 3850,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783227330/4-zinger-burger-with-fries-1-reactangle-pizza-1-pizza-fries_rjvud3.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "cee2fee3-8d59-47b5-af02-690c24d1a2f1",
+      "categoryId": "3b85a29b-b3fd-48d1-84b2-7c9a3e0ffcc1",
+      "name": "Three person deal",
+      "description": "3 Small Pizza, 2 Zinger Burger, 1 Ltr cola next",
+      "price": 1200,
+      "compareAtPrice": 2100,
+      "badge": {
+        "text": "Best Seller",
+        "color": "#D62828"
+      },
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1795889681/shopes/azfoodcorner/Menu%20Item/three-person-deal.webp",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "a4e464cd-7547-44a2-a4db-70ada1d7eb03",
+      "categoryId": "578dc9b4-eacb-4495-a13d-ec80f901355b",
+      "name": "Super Supreme",
+      "description": "",
+      "price": 499,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "9702d898-8358-4f44-8fec-3b3f32316c3c",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Creamy Tikka",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783285550/creamy-tikka_lv0nbc.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "d10dbf9f-5681-484f-8296-88ebcf4d0ec4",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Fajita Sicilian",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783288183/fajita-pizza_uwjwle.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "97ee2f89-37f3-4e56-85dd-4a282c89786e",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Malai Boti",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "abcab252-83a7-4956-b212-37c39e090bb7",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Pepperoni",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783286169/pepperoni_xavb8e.png",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "223b02eb-0b7e-4c10-90ba-6611db361160",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Supreme",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "3bf03a60-0657-4d59-92ed-514329ba2f95",
+      "categoryId": "19a21d03-68c3-4e39-b144-bba0f41f3f7e",
+      "name": "Green Shawarma",
+      "description": "",
+      "price": 399,
+      "compareAtPrice": null,
+      "badge": null,
+      "image": "https://res.cloudinary.com/dvyhnxnpq/image/upload/v1783198029/Logo_wiu5ll.jpg",
+      "featured": false,
+      "available": true
+    }
+  ]
+}
